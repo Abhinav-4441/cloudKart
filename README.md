@@ -15,3 +15,6 @@ Frontend trainer preparation: on an internet-connected Linux machine with Node.j
 
 ## Validation status
 Python and JS syntax and package JSON checked in authoring environment; dependencies could not be installed there due to network restrictions. MySQL integration, npm build, live API tests and EC2 deployment are not yet validated. Trainer must run the smoke test before student rollout. No package vulnerability audit has been completed.
+
+## Training environment
+Ubuntu 24.04 LTS on AWS EC2.
