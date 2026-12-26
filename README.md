@@ -21,3 +21,6 @@ Ubuntu 24.04 LTS on AWS EC2.
 
 ## Source Code Management
 Git and GitHub
+
+## Support
+Contact the DevOps team
