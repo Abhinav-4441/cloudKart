@@ -18,3 +18,6 @@ Python and JS syntax and package JSON checked in authoring environment; dependen
 
 ## Training environment
 Ubuntu 24.04 LTS on AWS EC2.
+
+## Source Code Management
+Git and GitHub
